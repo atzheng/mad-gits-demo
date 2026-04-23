@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 I have a pet rat (noun) named Charles.
+=======
+I have a pet bull (noun) named Charles.
+>>>>>>> 7027b0e4ac234e9b20802ce0df193ed70924a7db
 
 He is very ______ (adjective).
 
